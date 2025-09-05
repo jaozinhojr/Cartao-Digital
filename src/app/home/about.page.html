@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- Início do Cabeçalho da Página -->
+<ion-header>
+  <ion-toolbar color="white">
+
+    <!-- 
+      Este é o botão de voltar padrão do Ionic.
+      Ele aparece automaticamente quando se navega para esta página.
+      O 'defaultHref' garante que, se a página for aberta diretamente,
+      o botão de voltar levará para a página inicial.
+    -->
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+
+    <!-- Título da Página -->
+    <ion-title>Sobre Mim</ion-title>
+
+  </ion-toolbar>
+</ion-header>
+<!-- Fim do Cabeçalho -->
+
+
+<!-- Início do Conteúdo Principal da Página -->
+<ion-content class="ion-padding">
+
+  <!-- Um contêiner para organizar melhor o texto -->
+  <div class="about-content">
+
+    <!-- Título da sua apresentação -->
+    <h2>Minha Apresentação</h2>
+
+    <!-- 
+      Parágrafo para o seu texto. 
+      Lembre-se de substituir este texto pelo seu!
+    -->
+    <p>
+      Oi, sou:João Vitor Corrêa de Oliveira, estudante do curso de Análise e desenvolvimento de sistemas na faculdade unisuam.
+      Estou muito animado para mergulhar no mundo do desenvolvimento móvel com Ionic e Angular.
+      Nas minhas horas vagas, gosto de ler mangás, ver filmes, séries e animes,jogar, praticar esportes em geral e musculação.
+      Espero aprender muito nesta disciplina(se o código funcionar kskskskks) e criar projetos prósperos!
+    </p>
+
+    <!-- 
+      Este é o botão explícito para voltar, como solicitado na atividade.
+      A função (click)="voltarParaHome()" deve ser criada no arquivo about.page.ts.
+    -->
+    <ion-button expand="block" (click)="voltarParaHome()" color="white">
+      <ion-icon slot="start" name="arrow-back"></ion-icon>
+      Voltar para o Início
+    </ion-button>
+
+  </div>
+
+</ion-content>
+<!-- Fim do Conteúdo Principal -->

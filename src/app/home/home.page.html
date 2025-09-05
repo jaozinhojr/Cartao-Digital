@@ -1,0 +1,30 @@
+<ion-header>
+    <ion-toolbar color="white">
+      <ion-title>
+        Cartão de Identificação
+      </ion-title>
+    </ion-toolbar>
+  </ion-header>
+  
+  <ion-content >
+    <!-- Container para centralizar o conteúdo -->
+    <div class="card-container">
+  
+      <!-- Sua Foto -->
+      <img src="./assets/minha-foto.jpeg" alt="Minha Foto" class="profile-photo" />
+  
+      <!-- Seu Nome Completo -->
+      <ion-card-title>João Vitor Corrêa de Oliveira</ion-card-title>
+  
+      <!-- Seu Código da Turma -->
+      <ion-card-subtitle>Matrícula:24100743</ion-card-subtitle>
+  
+      <ion-button expand="block" (click)="irParaSobre()" color="white">
+        Sobre Mim
+        <ion-icon slot="end" name="arrow-forward"></ion-icon>
+      </ion-button>
+  
+    </div>
+  
+    
+  </ion-content>

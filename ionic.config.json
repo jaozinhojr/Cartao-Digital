@@ -1,0 +1,7 @@
+{
+  "name": "AV Formadora 1(2025)",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

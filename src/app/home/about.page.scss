@@ -1,0 +1,27 @@
+/* Estilos para a página "Sobre" */
+
+.about-content {
+  padding-top: 15px;
+  text-align: center; /* Centraliza o texto para um visual mais limpo */
+}
+
+h2 {
+  font-weight: bold;
+  color: white; /* Usa a cor primária do seu tema */
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1.1em; /* Aumenta um pouco o tamanho da fonte */
+  line-height: 1.6; /* Melhora a legibilidade com mais espaço entre as linhas */
+  color: white;
+  margin-bottom: 30px;
+  padding: 0 10px; /* Evita que o texto cole nas bordas em telas pequenas */
+}
+
+/* Estilo para o botão de voltar, para dar um destaque */
+ion-button {
+  margin-top: 20px;
+ --box-shadow: 0 2px 8px black;
+    color: white;
+}
